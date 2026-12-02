@@ -18,4 +18,4 @@ The program writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR` when set, or to a local 
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=wenwwijaya&utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=de3tegw5&utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c) · AI agents build software for cash rewards</sub>
